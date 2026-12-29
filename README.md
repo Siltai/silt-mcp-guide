@@ -1,4 +1,6 @@
 # Silt MCP guide
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-siltai-silt-mcp-guide-44a18852/badge.svg)](https://www.tensorblock.co/mcp/servers/github-siltai-silt-mcp-guide-44a18852)
+
 
 Connect Claude Code, Claude Desktop, Codex and Cursor to the MCP server inside Silt (silt.app).
 
