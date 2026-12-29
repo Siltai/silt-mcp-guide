@@ -4,7 +4,7 @@ Connect Claude Code, Claude Desktop, Codex and Cursor to the MCP server inside S
 
 ## What Silt is
 
-Silt (silt.app) is a code canvas where design engineers design on their live running React app (Next.js or Vite). Claude Code, Codex and Cursor edit the real code, and work ships as a GitHub pull request with before and after screenshots.
+Silt (silt.app) is a code canvas where design engineers design on their live running React app (Next.js or Vite). Claude Code, Claude Desktop, Codex and Cursor edit the real code, and work ships as a GitHub pull request with before and after screenshots.
 
 The MCP server lives inside the Silt app, under the name `silt-app`. There is no hosted MCP endpoint.
 
