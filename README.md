@@ -1,6 +1,6 @@
 # Silt MCP guide
 
-Connect Claude Code, Codex and Cursor to the MCP server inside Silt (silt.app).
+Connect Claude Code, Claude Desktop, Codex and Cursor to the MCP server inside Silt (silt.app).
 
 ## What Silt is
 
