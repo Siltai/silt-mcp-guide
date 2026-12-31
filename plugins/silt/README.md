@@ -32,7 +32,9 @@ cp -R plugins/silt/skills/silt-canvas ~/.agents/skills/
 
 ## Connect Silt
 
-The MCP server lives inside the Silt app. There is no hosted MCP endpoint. The plugin does not connect it for you:
+The MCP server runs inside the Silt app, and agents on your Mac connect to it locally. The plugin does not connect it for you. To connect Grok remotely, see [Silt for Grok](https://github.com/Siltai/silt-grok-plugin).
+
+To connect Claude Code or Codex:
 
 1. [Download Silt](https://silt.app/download) and open a Next.js or Vite repo.
 2. In Silt, go to **Settings > Agents > Use Silt from other apps** and toggle on the agent you want to connect.
