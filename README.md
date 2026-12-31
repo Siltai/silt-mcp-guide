@@ -20,7 +20,7 @@ Silt needs a Next.js or Vite React codebase. See [Limits](#limits).
 
 ## How to connect an agent
 
-The MCP server lives inside the Silt app, under the name `silt-app`. There is no hosted MCP endpoint.
+The MCP server runs inside the Silt app, under the name `silt-app`. Agents on your Mac connect to it locally, as described here. To connect Grok remotely, see [Silt for Grok](https://github.com/Siltai/silt-grok-plugin).
 
 1. [Download Silt](https://silt.app/download) and open a Next.js or Vite repo.
 2. In Silt, go to **Settings > Agents > Use Silt from other apps** and toggle on the app you want to connect. Silt writes the connector config itself.
