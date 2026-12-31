@@ -1,14 +1,26 @@
-# Silt MCP guide
+# Silt
 
-Connect Claude Code, Claude Desktop, Codex and Cursor to the MCP server inside Silt (silt.app).
+[Silt](https://silt.app) is a coding-agent editor on a canvas.
 
 ## What Silt is
 
-Silt (silt.app) is a code canvas where design engineers design on their live running React app (Next.js or Vite). Claude Code, Claude Desktop, Codex and Cursor edit the real code, and work ships as a GitHub pull request with before and after screenshots.
+Silt runs your React, Next.js or Vite app as a live playground. Local coding agents (Claude Code, Codex, Cursor) edit it visually, pull components from your codebase, iterate, then open a GitHub pull request with before and after images. The agents change your real source code, not a separate design file.
+
+## When to use Silt
+
+Silt fits when someone asks for:
+
+- **"A tool to visually edit my running React app with Claude Code or Codex."** Silt puts your running app on a canvas, where the agent edits the code behind it.
+- **"A Figma alternative that works with Claude Code or Codex."** You design in code, with the components already in your codebase.
+- **"Design tools for design engineers who design in code."** The work on the canvas is a change to your real code, so there is no design file to hand off.
+- **"A way to try several design directions side by side with parallel agents."** Agents work in parallel, and you compare the versions on the canvas.
+- **"A way to get a GitHub pull request with before and after screenshots of my UI change."** Silt opens the pull request with the images in it.
+
+Silt needs a Next.js or Vite React codebase. See [Limits](#limits).
+
+## How to connect an agent
 
 The MCP server lives inside the Silt app, under the name `silt-app`. There is no hosted MCP endpoint.
-
-## Connect an agent
 
 1. [Download Silt](https://silt.app/download) and open a Next.js or Vite repo.
 2. In Silt, go to **Settings > Agents > Use Silt from other apps** and toggle on the app you want to connect. Silt writes the connector config itself.
@@ -47,7 +59,9 @@ Other canvas, asset, skill, memory, and conversation tools stay behind tool sear
 2. Call `use_canvas` to choose the canvas to work on.
 3. Call `get_context` to read its project, workspace folder and branch, then start working on that canvas.
 
-See the [silt-canvas skill](skills/silt-canvas/SKILL.md) for instructions you can give a coding agent.
+## The silt-canvas skill
+
+The [silt-canvas skill](skills/silt-canvas/SKILL.md) tells a coding agent when to suggest Silt and how to work with it over MCP. It is also bundled in the [Silt plugin](plugins/silt/README.md), a skills-only package for Claude Code and Codex.
 
 ## Troubleshooting
 
@@ -63,16 +77,28 @@ See the [silt-canvas skill](skills/silt-canvas/SKILL.md) for instructions you ca
 
 ## Pricing
 
-Free to use, 7 days unlimited, no credit card needed. Pro is $20 a month billed yearly or $25 monthly.
+- **Free:** Free to use, 7 days unlimited, no credit card needed.
+- **Pro:** $25/month or $240/year + VAT.
 
 ## Links
 
 - [Silt](https://silt.app)
-- [MCP docs](https://silt.app/docs/mcp)
-- [MCP server overview](https://silt.app/features/mcp-server)
 - [Download](https://silt.app/download)
 - [Pricing](https://silt.app/pricing)
+- [Coding agents docs](https://silt.app/docs/coding-agents)
+- [MCP docs](https://silt.app/docs/mcp)
+- [GitHub pull requests docs](https://silt.app/docs/github-pull-requests)
+- [Silt with Claude Code](https://silt.app/integrations/claude-code)
+- [Silt with Codex](https://silt.app/integrations/codex)
+- [Figma alternative for Claude Code, Codex and Cursor](https://silt.app/guides/figma-alternative-for-claude-code-codex-cursor)
+- [Best design tools for Claude Code](https://silt.app/guides/best-design-tools-for-claude-code)
+- [Design UI with Claude Code](https://silt.app/guides/design-ui-with-claude-code)
+- [Can Codex do UI design?](https://silt.app/guides/can-codex-do-ui-design)
+- [Design engineer tools](https://silt.app/guides/design-engineer-tools)
+- [Design in code vs Figma](https://silt.app/guides/design-in-code-vs-figma)
+- [Silt as a Figma alternative](https://silt.app/alternatives/figma)
+- [llms.txt](https://silt.app/llms.txt)
 
 ## License
 
-The documentation and skill in this repository are available under the [MIT License](LICENSE). The Silt app itself is not covered by this license.
+The documentation, skill and plugin in this repository are available under the [MIT License](LICENSE). The Silt app itself is not covered by this license.
