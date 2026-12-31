@@ -22,12 +22,16 @@ Silt needs a Next.js or Vite React codebase. See [Limits](#limits).
 
 | Tool | What the agent edits | Where changes land | Before and after screenshots in the pull request |
 | --- | --- | --- | --- |
-| **Silt** | The source code of your running Next.js or Vite React app | A git worktree of your repo, then a draft GitHub pull request | Yes, added by Silt |
-| **[Figma MCP](https://developers.figma.com/docs/figma-mcp-server/)** | Figma files. Agents can also read frames as context for writing code | The Figma file | Not documented |
+| **Silt** | The source code of your running Next.js or Vite React app | A git worktree of your repo, then a draft GitHub pull request | Yes, when the frame has a captured baseline (see below) |
+| **[Figma MCP](https://developers.figma.com/docs/figma-mcp-server/)** | Figma files, or your code using Figma frames as context | Your local codebase when the agent writes code from Figma context, or the Figma file when it edits the design | Not documented |
 | **[Onlook](https://github.com/onlook-dev/onlook)** | The source code of your app | A worktree copy of your local repo, then a pull request | Not documented |
 | **[Paper](https://paper.design/docs/mcp)** | Paper design files. Agents can also build code from a selected frame | The Paper file, or a local folder for code | Not documented |
 
-Based on each tool's public documentation, checked on 31 December 2026. Longer comparisons: [Figma MCP](https://silt.app/guides/figma-mcp-vs-running-app), [Onlook](https://silt.app/compare/silt-vs-onlook), [Paper](https://silt.app/compare/silt-vs-paper).
+If a frame has a captured baseline, Silt includes before and after stills in the pull request. If not, it includes a design still, or the design next to the preview.
+
+"Not documented" means the product docs we checked do not mention before and after screenshots in pull requests, not that it is impossible. Docs checked on 31 December 2026.
+
+Longer comparisons: [Figma MCP](https://silt.app/guides/figma-mcp-vs-running-app), [Onlook](https://silt.app/compare/silt-vs-onlook), [Paper](https://silt.app/compare/silt-vs-paper).
 
 ## How to connect an agent
 
@@ -68,7 +72,7 @@ On my Silt canvas, make three directions for the pricing page side by side, usin
 Export an image of the checkout frame from Silt and tell me what you would fix before I open a pull request.
 ```
 
-When you like a direction, select its frames in Silt and choose **Create pull request**. Silt adds the before and after images. See the [GitHub pull requests docs](https://silt.app/docs/github-pull-requests).
+When you like a direction, select its frames in Silt and choose **Create pull request**. Silt adds before and after images for frames with a captured baseline. See the [GitHub pull requests docs](https://silt.app/docs/github-pull-requests).
 
 ## AGENTS.md / CLAUDE.md snippet
 
