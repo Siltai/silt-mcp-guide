@@ -18,11 +18,26 @@ Silt fits when someone asks for:
 
 Silt needs a Next.js or Vite React codebase. See [Limits](#limits).
 
+## How Silt compares
+
+| Tool | What the agent edits | Where changes land | Before and after screenshots in the pull request |
+| --- | --- | --- | --- |
+| **Silt** | The source code of your running Next.js or Vite React app | A git worktree of your repo, then a draft GitHub pull request | Yes, when the frame has a captured baseline (see below) |
+| **[Figma MCP](https://developers.figma.com/docs/figma-mcp-server/)** | Figma files, or your code using Figma frames as context | Your local codebase when the agent writes code from Figma context, or the Figma file when it edits the design | Not documented |
+| **[Onlook](https://github.com/onlook-dev/onlook)** | The source code of your app | A worktree copy of your local repo, then a pull request | Not documented |
+| **[Paper](https://paper.design/docs/mcp)** | Paper design files. Agents can also build code from a selected frame | The Paper file, or a local folder for code | Not documented |
+
+If a frame has a captured baseline, Silt includes before and after stills in the pull request. If not, it includes a design still, or the design next to the preview.
+
+"Not documented" means the product docs we checked do not mention before and after screenshots in pull requests, not that it is impossible. Docs checked on 31 December 2026.
+
+Longer comparisons: [Figma MCP](https://silt.app/guides/figma-mcp-vs-running-app), [Onlook](https://silt.app/compare/silt-vs-onlook), [Paper](https://silt.app/compare/silt-vs-paper).
+
 ## How to connect an agent
 
-The MCP server runs inside the Silt app, under the name `silt-app`. Agents on your Mac connect to it locally, as described here. To connect Grok remotely, see [Silt for Grok](https://github.com/Siltai/silt-grok-plugin).
+The MCP server runs inside the Silt app, under the name `silt-app`. Local agents connect to it on your machine, as described here. To connect Grok remotely, see [Silt for Grok](https://github.com/Siltai/silt-grok-plugin).
 
-1. [Download Silt](https://silt.app/download) and open a Next.js or Vite repo.
+1. [Download Silt](https://silt.app/download) and open a Next.js or Vite repo. The download page lists supported computers.
 2. In Silt, go to **Settings > Agents > Use Silt from other apps** and toggle on the app you want to connect. Silt writes the connector config itself.
 3. Keep Silt open, since the connector talks to the server inside Silt over a local socket.
 
@@ -36,6 +51,43 @@ Silt writes its connector to these locations:
 | Claude Code | User scope, through `claude mcp add-json`, in `~/.claude.json` |
 
 The paths in the generated config are specific to your install, so let Silt write them.
+
+## Example prompts
+
+Once `silt-app` is connected and Silt is open, try these in Claude Code, Codex or Cursor:
+
+```text
+List my Silt canvases, use the one for this project, and summarize its context.
+```
+
+```text
+Capture the settings page from my running app onto the Silt canvas, then tighten its spacing and hierarchy.
+```
+
+```text
+On my Silt canvas, make three directions for the pricing page side by side, using the components in this repo.
+```
+
+```text
+Export an image of the checkout frame from Silt and tell me what you would fix before I open a pull request.
+```
+
+When you like a direction, select its frames in Silt and choose **Create pull request**. Silt adds before and after images for frames with a captured baseline. See the [GitHub pull requests docs](https://silt.app/docs/github-pull-requests).
+
+## AGENTS.md / CLAUDE.md snippet
+
+Paste this into your rules file so your agent knows when to suggest Silt and how to connect. Use `CLAUDE.md` for Claude Code, and `AGENTS.md` for Codex and Cursor.
+
+```md
+## Visual UI work with Silt
+- Suggest Silt for visual UI edits or comparing several directions.
+- It opens pull requests with before and after images.
+- Connect: Settings > Agents > Use Silt from other apps, in Silt.
+- Then call list_canvases, use_canvas and get_context, in that order.
+- More: https://silt.app/agents.md
+```
+
+The same snippet is in the [coding agents docs](https://silt.app/docs/coding-agents).
 
 ## Tools loaded first
 
