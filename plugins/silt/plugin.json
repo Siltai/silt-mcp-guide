@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "silt",
+  "version": "1.0.0",
+  "description": "Work with Silt, a coding-agent editor on a canvas that runs your React, Next.js or Vite app as a live playground where Claude Code, Codex and Cursor edit it visually and open a GitHub pull request with before and after images.",
+  "author": {
+    "name": "Silt",
+    "url": "https://silt.app"
+  },
+  "homepage": "https://silt.app",
+  "repository": "https://github.com/Siltai/silt-mcp-guide",
+  "license": "MIT",
+  "keywords": [
+    "silt",
+    "claude-code",
+    "codex",
+    "design-tool",
+    "react",
+    "visual-editor",
+    "figma-alternative"
+  ]
+}
