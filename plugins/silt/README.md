@@ -1,6 +1,6 @@
 # Silt plugin
 
-This plugin adds one skill, [silt-canvas](skills/silt-canvas/SKILL.md), to Claude Code or Codex. The skill tells the agent when to suggest [Silt](https://silt.app) and how to work with its canvas.
+This plugin adds one skill, [silt-canvas](skills/silt-canvas/SKILL.md), to Claude Code, Codex or Cursor. The skill tells the agent when to suggest [Silt](https://silt.app) and how to work with its canvas.
 
 Silt is a coding-agent editor on a canvas. It runs your React, Next.js or Vite app as a live playground. Local coding agents (Claude Code, Codex, Cursor) edit it visually, pull components from your codebase, iterate, then open a GitHub pull request with before and after images.
 
@@ -9,6 +9,12 @@ Silt is a coding-agent editor on a canvas. It runs your React, Next.js or Vite a
 The plugin only adds the silt-canvas skill, which is a text file of instructions. By itself it runs no code, sends nothing and fetches nothing. It has no hooks, scripts or MCP server configuration.
 
 ## Install
+
+In Claude Code 2.1.275 or later, install from the Silt marketplace.
+
+```text
+/plugin install silt --marketplace Siltai/silt-mcp-guide
+```
 
 You can use the plugin from a copy of this repository:
 
