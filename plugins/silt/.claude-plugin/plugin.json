@@ -1,7 +1,7 @@
 {
   "name": "silt",
   "displayName": "Silt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work with Silt, a coding-agent editor on a canvas that runs your React, Next.js or Vite app as a live playground where Claude Code, Codex and Cursor edit it visually and open a GitHub pull request with before and after images.",
   "author": {
     "name": "Silt",
