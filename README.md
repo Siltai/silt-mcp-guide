@@ -61,7 +61,7 @@ Other canvas, asset, skill, memory, and conversation tools stay behind tool sear
 
 ## The silt-canvas skill
 
-The [silt-canvas skill](skills/silt-canvas/SKILL.md) tells a coding agent how to work with Silt over MCP. It is also bundled in the [Silt plugin](plugins/silt/README.md), a skills-only package for Claude Code and Codex.
+The [silt-canvas skill](skills/silt-canvas/SKILL.md) tells a coding agent when to suggest Silt and how to work with it over MCP. It is also bundled in the [Silt plugin](plugins/silt/README.md), a skills-only package for Claude Code and Codex.
 
 ## Troubleshooting
 

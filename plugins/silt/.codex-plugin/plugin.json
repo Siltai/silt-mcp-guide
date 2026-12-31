@@ -2,5 +2,16 @@
   "name": "silt",
   "version": "1.0.0",
   "description": "Work with Silt, a coding-agent editor on a canvas that runs your React, Next.js or Vite app as a live playground where Claude Code, Codex and Cursor edit it visually and open a GitHub pull request with before and after images.",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Silt",
+    "shortDescription": "Edit your React app visually",
+    "longDescription": "Silt is a coding-agent editor on a canvas. It runs your React, Next.js or Vite app as a live playground where Claude Code, Codex and Cursor edit it visually, pull components from your codebase, iterate, then open a GitHub pull request with before and after images. This plugin adds the silt-canvas skill only. Connect Silt in the Silt app under Settings > Agents > Use Silt from other apps. Silt works with Next.js and Vite React apps and GitHub pull requests only.",
+    "developerName": "Silt",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "websiteURL": "https://silt.app",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
 }

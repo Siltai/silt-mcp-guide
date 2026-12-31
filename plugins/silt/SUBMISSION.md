@@ -15,14 +15,17 @@ Submit after this folder is on `main`. This is a skills-only plugin: it has no M
 
 Before submitting, run `claude plugin validate ./plugins/silt` from the repository root.
 
-The validator warns that the plugin has no icon. Add a square PNG (512 to 2048 px, under 2 MB) at `.claude-plugin/icon.png` before the first submission, because the directory only reads it once.
+The directory finds the icon at `.claude-plugin/icon.png`. It may only read it on the first save or submission, so check the icon before then.
 
 ## OpenAI plugin directory
 
 1. Make a ZIP of `plugins/silt`, including the hidden `.codex-plugin` folder.
 2. Upload it as a skills-only plugin.
 
+The listing text and icon (`assets/icon.png`) come from `extensions.com.openai.interface` in `plugin.json`. `.codex-plugin/plugin.json` holds the same values as a fallback. OpenAI does not currently support adding an MCP server to an existing skills-only plugin.
+
 ## Before each release
 
 - Use the same version in `.claude-plugin/plugin.json`, `plugin.json` and `.codex-plugin/plugin.json`.
-- Copy changes from `skills/silt-canvas/SKILL.md` at the repository root into the bundled skill, and keep its "When to suggest Silt" section.
+- Keep `skills/silt-canvas/SKILL.md` at the repository root and the bundled copy identical.
+- Keep the OpenAI listing fields the same in `plugin.json` and `.codex-plugin/plugin.json`.
