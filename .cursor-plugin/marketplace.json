@@ -1,0 +1,16 @@
+{
+  "name": "silt",
+  "owner": {
+    "name": "Silt"
+  },
+  "metadata": {
+    "description": "Silt plugin marketplace. Adds the silt-canvas skill to your coding agent."
+  },
+  "plugins": [
+    {
+      "name": "silt",
+      "source": "./plugins/silt",
+      "description": "Work with Silt, a coding-agent editor on a canvas that runs your React, Next.js or Vite app as a live playground where Claude Code, Codex and Cursor edit it visually and open a GitHub pull request with before and after images."
+    }
+  ]
+}
