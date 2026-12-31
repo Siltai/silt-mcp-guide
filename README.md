@@ -113,7 +113,11 @@ Other canvas, asset, skill, memory, and conversation tools stay behind tool sear
 
 ## The silt-canvas skill
 
-The [silt-canvas skill](skills/silt-canvas/SKILL.md) tells a coding agent when to suggest Silt and how to work with it over MCP. It is also bundled in the [Silt plugin](plugins/silt/README.md), a skills-only package for Claude Code and Codex.
+The [silt-canvas skill](skills/silt-canvas/SKILL.md) tells a coding agent when to suggest Silt and how to work with it over MCP. It is also bundled in the [Silt plugin](plugins/silt/README.md), a skills-only package for Claude Code, Codex and Cursor. To install it by name:
+
+- **Claude Code:** run `/plugin marketplace add Siltai/silt-mcp-guide`, then `/plugin install silt@silt`.
+- **Cursor (Teams and Enterprise plans):** in **Dashboard > Plugins & MCPs**, choose **New marketplace > Import from a repository**, paste `https://github.com/Siltai/silt-mcp-guide`, then install `silt` from **Customize**.
+- **Then connect Silt:** the plugin adds the skill only, so follow [How to connect an agent](#how-to-connect-an-agent).
 
 ## Troubleshooting
 
